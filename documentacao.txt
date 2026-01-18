@@ -1,0 +1,86 @@
+SISTEMA DE SUPORTE TÉCNICO (JAVA + MYSQL)
+
+1. VISÃO GERAL
+
+Este projeto consiste em um Sistema de Suporte Técnico desenvolvido em
+Java, utilizando JDBC para comunicação com um banco de dados MySQL. O
+sistema funciona via terminal (console) e permite o gerenciamento básico
+de usuários e chamados de suporte.
+
+O objetivo principal do projeto é aplicar conceitos fundamentais de: -
+Programação Orientada a Objetos (POO) - Persistência de dados com JDBC -
+Organização em camadas (DAO, Model, Util) - Estruturação de menus
+interativos em Java
+
+2. FUNCIONALIDADES
+
+O sistema possui as seguintes funcionalidades:
+
+1 - Cadastrar usuário Permite cadastrar um novo usuário informando: -
+Nome - Email
+
+2 - Abrir chamado Permite abrir um chamado de suporte informando: -
+Título do chamado - Descrição do problema - ID do usuário que abriu o
+chamado
+
+3 - Listar chamados Exibe todos os chamados cadastrados no sistema,
+mostrando informações como: - ID do chamado - Título - Descrição -
+Status
+
+4 - Fechar chamado Permite encerrar um chamado existente a partir do ID.
+
+0 - Sair Encerra a execução do sistema.
+
+3. ESTRUTURA DO PROJETO
+
+O projeto está organizado da seguinte forma:
+
+-   app
+    -   Main.java Classe principal responsável por iniciar o sistema.
+-   util
+    -   Menu.java Controla o menu interativo e as opções escolhidas pelo
+        usuário.
+-   dao
+    -   Conexao.java Responsável por fornecer a conexão com o banco de
+        dados MySQL.
+    -   UsuarioDAO.java Contém os métodos de acesso aos dados da tabela
+        de usuários.
+    -   ChamadoDAO.java Contém os métodos de acesso aos dados da tabela
+        de chamados.
+-   model
+    -   Usuario.java Representa a entidade Usuário.
+    -   Chamado.java Representa a entidade Chamado.
+
+4. BANCO DE DADOS
+
+O sistema utiliza um banco de dados MySQL.
+
+Tabelas principais:
+
+USUARIO - id - nome - email
+
+CHAMADO - id - titulo - descricao - status - usuario_id (chave
+estrangeira para USUARIO)
+
+5. TECNOLOGIAS UTILIZADAS
+
+-   Java (JDK 8 ou superior)
+-   MySQL
+-   JDBC
+-   IDE (Eclipse, IntelliJ ou VS Code)
+-   Terminal/Console
+
+6. APRENDIZADOS DO PROJETO
+
+Durante o desenvolvimento deste projeto foram trabalhados conceitos
+como: - Criação e uso de DAOs - PreparedStatement para evitar SQL
+Injection - Tratamento de exceções com try/catch - Organização de código
+em camadas - Integração Java + Banco de Dados
+
+7. CONSIDERAÇÕES FINAIS
+
+Este projeto é ideal para fins educacionais e pode ser expandido
+futuramente com: - Interface gráfica - Autenticação de usuários -
+Prioridade de chamados - Histórico de atendimentos
+
+Autor: Gustavo, Projeto desenvolvido para estudo e prática em Java.
